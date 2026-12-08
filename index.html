@@ -28,7 +28,7 @@
 
 <section id="pt" lang="pt-BR">
 <h1>Política de privacidade</h1>
-<p class="data">Última atualização: 7 de dezembro de 2026 (versão 0.10.0)</p>
+<p class="data">Última atualização: 8 de dezembro de 2026 (versão 0.11.0)</p>
 <p>O Organiza Aí é um app de organização financeira pessoal da Bobéier Labs. Esta política explica o que acontece com os seus dados.</p>
 
 <h2>1. Dados coletados</h2>
@@ -55,7 +55,9 @@
 <h2>5. Conexões com a internet</h2>
 <p>O app usa a internet só para buscar dados públicos. <strong>Nenhum dado pessoal ou financeiro seu é enviado.</strong></p>
 <ul>
-  <li><strong>Banco Central do Brasil</strong> (api.bcb.gov.br): índices públicos (CDI, poupança, IPCA) para calcular o rendimento das caixinhas.</li>
+  <li><strong>Banco Central do Brasil</strong> (api.bcb.gov.br): índices públicos (CDI, poupança, IPCA, Selic) para calcular o rendimento das caixinhas e do Tesouro Direto.</li>
+  <li><strong>CVM</strong> (dados.cvm.gov.br): dados abertos de fundos (lista de fundos multimercado e cota diária) para calcular as caixinhas de fundos. O app só baixa arquivos públicos; o filtro pelos seus fundos é feito no celular. Download automático só no Wi-Fi.</li>
+  <li><strong>Tesouro Transparente</strong> (tesourotransparente.gov.br): lista pública dos títulos do Tesouro Direto, para sugerir nomes no cadastro.</li>
   <li><strong>brapi.dev</strong> (opcional): cotações de ações e FIIs, só se você colar em Ajustes o token da sua própria conta na brapi. O app envia apenas o código do papel (ex.: PETR4) e o seu token. O token fica no armazenamento seguro do Android e não entra no backup. O uso da brapi segue a <a href="https://brapi.dev">política da brapi</a>.</li>
 </ul>
 <p>Como em qualquer acesso à internet, esses serviços podem ver o endereço IP do celular.</p>
@@ -65,7 +67,8 @@
 
 <h2>7. Permissões do app</h2>
 <ul>
-  <li><strong>Internet</strong>: buscar os índices e cotações do item 5.</li>
+  <li><strong>Internet</strong>: buscar os índices, cotações e dados públicos do item 5.</li>
+  <li><strong>Estado da rede</strong>: saber se o celular está no Wi-Fi, para os downloads grandes.</li>
   <li><strong>Biometria</strong>: bloqueio por digital ou PIN.</li>
   <li><strong>Notificações</strong> e <strong>iniciar com o celular</strong>: lembrete de contas no dia do vencimento, mesmo depois de reiniciar o celular. O texto do lembrete não mostra valores.</li>
 </ul>
@@ -91,7 +94,7 @@
 
 <section id="en" lang="en">
 <h1>Privacy policy</h1>
-<p class="data">Last updated: December 7, 2026 (version 0.10.0)</p>
+<p class="data">Last updated: December 8, 2026 (version 0.11.0)</p>
 <p>Organiza Aí is a personal finance app by Bobéier Labs. This policy explains what happens to your data.</p>
 
 <h2>1. Data we collect</h2>
@@ -118,7 +121,9 @@
 <h2>5. Internet connections</h2>
 <p>The app uses the internet only to fetch public data. <strong>None of your personal or financial data is sent.</strong></p>
 <ul>
-  <li><strong>Central Bank of Brazil</strong> (api.bcb.gov.br): public rates (CDI, savings, IPCA) to calculate savings box returns.</li>
+  <li><strong>Central Bank of Brazil</strong> (api.bcb.gov.br): public rates (CDI, savings, IPCA, Selic) to calculate savings box and Tesouro Direto returns.</li>
+  <li><strong>CVM</strong> (dados.cvm.gov.br): open fund data (list of multimarket funds and daily quota) to calculate fund boxes. The app only downloads public files; filtering by your funds happens on the phone. Automatic download on Wi-Fi only.</li>
+  <li><strong>Tesouro Transparente</strong> (tesourotransparente.gov.br): public list of Tesouro Direto bonds, to suggest names when you add one.</li>
   <li><strong>brapi.dev</strong> (optional): stock and REIT quotes, only if you paste the token of your own brapi account in Settings. The app sends only the ticker (e.g. PETR4) and your token. The token stays in Android secure storage and is not included in backups. Use of brapi follows <a href="https://brapi.dev">brapi's policy</a>.</li>
 </ul>
 <p>As with any internet access, these services can see your phone's IP address.</p>
@@ -128,7 +133,8 @@
 
 <h2>7. App permissions</h2>
 <ul>
-  <li><strong>Internet</strong>: fetch the rates and quotes in item 5.</li>
+  <li><strong>Internet</strong>: fetch the rates, quotes and public data in item 5.</li>
+  <li><strong>Network state</strong>: check if the phone is on Wi-Fi, for large downloads.</li>
   <li><strong>Biometrics</strong>: fingerprint or PIN lock.</li>
   <li><strong>Notifications</strong> and <strong>run at startup</strong>: bill reminders on the due date, even after the phone restarts. Reminder text shows no amounts.</li>
 </ul>
