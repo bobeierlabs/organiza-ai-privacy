@@ -1,4 +1,4 @@
-# Organiza Aí – páginas públicas
+# Esquilo – páginas públicas
 
 Publicado no GitHub Pages: https://bobeierlabs.github.io/organiza-ai-privacy/
 
